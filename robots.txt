@@ -1,2 +1,3 @@
 User-agent: *
 Allow: /
+Sitemap: https://mirzagasanov.ru/sitemap.xml
